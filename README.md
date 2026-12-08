@@ -1,55 +1,61 @@
-Hi there, I'm Danyel Henrique Fidel 👋
+<p align="center">
+  <a href="https://danyelhenrique.tech">
+    <img src="./avatar.png" width="180" alt="Danyel Henrique Fidel palestrando com microfone" />
+  </a>
+</p>
 
-Senior Full Stack & Applied AI Engineer
+<h1 align="center">Danyel Henrique Fidel</h1>
 
-I am a Senior Full Stack Engineer with strong academic foundations in Software Engineering and Sociology. I specialize in building high-scale distributed systems, resilient cloud-native microservices, and integrating Generative AI & Agentic Architectures into mission-critical applications.
+<p align="center">
+  <strong>Generative AI Engineer & Senior Full Stack Developer</strong><br />
+  I build systems that scale, and I know which technical decisions make that happen.<br />
+  10+ years taking products from prototype to production · Rio de Janeiro, Brazil 🇧🇷
+</p>
 
-With proven business impact — such as boosting operational productivity by 70% in offline-first systems and scaling applications for over 9 million users — I bridge the gap between robust software engineering and practical AI solutions.
+<p align="center">
+  <a href="https://danyelhenrique.tech">Website</a> ·
+  <a href="https://www.linkedin.com/in/danyel-henrique-fidel/">LinkedIn</a> ·
+  <a href="https://bigsteppers.com.br">Blog</a> ·
+  <a href="mailto:danyelhenriquefidel@gmail.com">Email</a>
+</p>
 
-🤖 Applied AI & Generative AI Stack
+---
 
-My focus in AI centers on moving beyond basic model invocation toward architecting enterprise-ready GenAI ecosystems:
+### Now
 
-Retrieval-Augmented Generation (RAG): Designing end-to-end RAG pipelines that ground LLMs on proprietary business data to eliminate hallucinations and enable semantic search.
+- 🤖 **Generative AI Engineer at Stefanini**: RAG, agents and enterprise copilots on Azure AI Foundry, Azure OpenAI and Copilot Studio, from prototype to production.
+- 🧩 Building multi-agent systems with **LangGraph, Semantic Kernel and MCP**, with evaluation and observability.
+- ✍️ Writing about software and AI on [**DAMN.**](https://bigsteppers.com.br), a blog and CMS I built from scratch (Next.js, Lexical, Hono, PostgreSQL, Docker).
 
-Vector Databases & Search: Hands-on experience with Pinecone, PGVector, and Qdrant for high-dimensional vector indexation, similarity search, and high-performance retrieval.
+### What I've shipped
 
-Embeddings & Semantic Workflows: Generating and managing custom embeddings to automate complex decision-making processes, operational workflows, and knowledge discovery.
+| | |
+|---|---|
+| 🏦 **Sicredi** (fintech, 9M+ members) | Micro-frontends with Module Federation: deploys went **from ~5 days to under 4 hours** per module. TypeScript + TDD on transaction flows: **~30% fewer incidents**. |
+| 🌾 **Agriness S4** (agritech) | Lazy loading, code splitting and a design system: **~35% faster** load times. |
+| 🧠 **Generative AI** | RAG pipelines with semantic search: **~70% less time** spent finding information. Automations freeing **~5 h/week** per developer. |
+| 💎 **Luxury e-commerce** | Stores for **Dior, Cartier and Armani**. Component library: **~50% less time** to build new screens. |
 
-LLM Integration & Orchestration: Embedding AI capability natively into Java (Spring Boot) and Node.js (NestJS) backends, enforcing structured outputs, prompt optimization, and safety guardrails.
+### Stack
 
-Predictive Analytics: Supporting predictive modeling and financial data intelligence for fraud detection and automated decision systems.
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,java,spring,python,graphql,postgres,mongodb,redis,kafka,docker,kubernetes,azure,aws,gcp,githubactions&perline=10" alt="TypeScript, React, Next.js, Node.js, NestJS, Java, Spring, Python, GraphQL, PostgreSQL, MongoDB, Redis, Kafka, Docker, Kubernetes, Azure, AWS, GCP, GitHub Actions" />
+</p>
 
-🛠️ Complete Tech Stack
+**AI:** LLM · RAG · Agents · LangChain · LangGraph · MCP · Azure AI Foundry · Azure OpenAI · Copilot Studio · Databricks · MLflow
+**Architecture:** Micro-frontends · DDD · Clean Architecture · Event-driven · TDD
 
-AI & Data Intelligence
+### How I work
 
-Backend Engineering
+I make trade-offs explicit (REST vs event-driven, monorepo vs micro-frontends, low code vs custom code), and every decision comes with its cost, risk and reason. I try to understand the problem before writing the first line of code.
 
-Frontend Engineering
+<details>
+<summary>🇧🇷 Em português</summary>
 
-Cloud, DevOps & Data Platforms
+<br />
 
-🚀 Key Highlights & Expertise
+Sou **Generative AI Engineer na Stefanini** e **Senior Full Stack Developer**, com mais de 10 anos levando produtos do protótipo à produção. Já trabalhei na plataforma do Sicredi (mais de 9 milhões de associados), na Agriness e em e-commerces de marcas de luxo como Dior, Cartier e Armani. Hoje construo RAG, agentes e copilots no ecossistema Microsoft e escrevo sobre software e IA no [Bigsteppers.](https://bigsteppers.com.br).
 
-⚡ High-Scale Microservices & Microfrontends: Experience architecting hybrid multi-cloud platforms (AWS/Azure) following Domain-Driven Design (DDD), Clean Architecture, and strict test coverage (Jest, RTL).
+Portfólio completo em [danyelhenrique.tech](https://danyelhenrique.tech).
 
-🔄 Offline-First & Event-Driven Systems: Built bidirectional queue-based sync engines ensuring high resilience and uninterrupted operation in disconnected environments.
-
-📊 Observability & Reliability: Implemented full distributed tracing and active monitoring utilizing Grafana, Dynatrace, and the ELK Stack.
-
-🎓 Education & Background
-
-B.S. in Software Engineering — UFRJ
-
-B.A. in Sociology — Universidade Estácio de Sá
-
-📫 Connect with Me
-
-Email: danyelhenriquefidel@gmail.com
-
-Phone: +55 (21) 98244-3787
-
-LinkedIn: [linkedin.com](https://www.linkedin.com/in/danyel-henrique-fidel/?isSelfProfile=true) 
-
-"Combining software engineering rigor, AI capabilities, and human-centric design to build scalable solutions."
+</details>
